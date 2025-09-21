@@ -1,0 +1,11 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace ScriptableObjects
+{
+    [CreateAssetMenu(fileName = "RoomDatabase", menuName = "Dungeon/Room Database")]
+    public class RoomDatabase : ScriptableObject
+    {
+        public List<RoomData> rooms;
+    }
+}

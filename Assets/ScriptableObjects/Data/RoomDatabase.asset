@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5adf02382cadb604b920e8f2d734bf5f, type: 3}
+  m_Name: RoomDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::RoomDatabase
+  rooms:
+  - roomPrefab: {fileID: 8790912604459304607, guid: 6f3e42336538963458ac59258d2bc212, type: 3}
+    roomType: 0
+  - roomPrefab: {fileID: 3398042133463719511, guid: 3aa8e094bb759ef4f9e193b70a1c43d4, type: 3}
+    roomType: 1
